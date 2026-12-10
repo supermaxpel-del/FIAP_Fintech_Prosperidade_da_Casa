@@ -2,6 +2,7 @@
 module.exports = {
   content: [
     "./index.html",
+    "./dark.html",
     "./src/**/*.{html,js}",
   ],
   theme: {

@@ -17,4 +17,111 @@
     stroke-linejoin: round;
     stroke-width: 2;
   }
+
+  body.dark-theme {
+    background-color: #101b2d;
+    color: #f8fafc;
+  }
+
+  .dark-theme [class~="bg-[#EAF4F2]"] {
+    background-color: #101b2d;
+  }
+
+  .dark-theme [class~="bg-white"] {
+    background-color: #162338;
+  }
+
+  .dark-theme .dark-sidebar {
+    background-color: #0d1726;
+  }
+
+  .dark-theme .dark-header {
+    background-color: #101b2d;
+  }
+
+  .dark-theme [class~="bg-[#DBEAFE]"] {
+    background-color: #1e3a66;
+  }
+
+  .dark-theme [class~="bg-[#EFF6FF]"] {
+    background-color: #1d2f4b;
+  }
+
+  .dark-theme [class~="bg-[#F0FDF4]"] {
+    background-color: #183129;
+  }
+
+  .dark-theme [class~="bg-[#F8FAFC]"] {
+    background-color: #1b2b44;
+  }
+
+  .dark-theme [class~="bg-[#E2E8F0]"] {
+    background-color: #111f33;
+  }
+
+  .dark-theme [class~="border-[#E2E8F0]"] {
+    border-color: #1e2e48;
+  }
+
+  .dark-theme [class~="border-[#DBEAFE]"] {
+    border-color: #2d456d;
+  }
+
+  .dark-theme [class~="border-[#BFDBFE]"] {
+    border-color: #3b82f6;
+  }
+
+  .dark-theme [class~="border-[#BBF7D0]"] {
+    border-color: #4d7c0f;
+  }
+
+  .dark-theme [class~="border-[#CBD5E1]/60"] {
+    border-color: rgb(43 67 104 / 80%);
+  }
+
+  .dark-theme [class~="text-[#1F2937]"] {
+    color: #f8fafc;
+  }
+
+  .dark-theme [class~="text-[#64748B]"] {
+    color: #94a3b8;
+  }
+
+  .dark-theme [class~="text-[#1D4ED8]"] {
+    color: #93c5fd;
+  }
+
+  .dark-theme [class~="text-[#2563EB]"] {
+    color: #60a5fa;
+  }
+
+  .dark-theme [class~="text-[#16A34A]"],
+  .dark-theme [class~="text-[#166534]"] {
+    color: #a3e635;
+  }
+
+  .dark-theme [class~="bg-[#16A34A]"] {
+    background-color: #a3e635;
+  }
+
+  .dark-theme [class~="hover:bg-[#F1F5F9]"]:hover {
+    background-color: #25395a;
+  }
+
+  .dark-theme [class~="hover:text-[#1F2937]"]:hover {
+    color: #f8fafc;
+  }
+
+  .dark-theme [class~="hover:border-[#CBD5E1]"]:hover {
+    border-color: #2d456d;
+  }
+
+  .dark-theme [class~="hover:text-[#1D4ED8]"]:hover {
+    color: #93c5fd;
+  }
+
+  .dark-theme .dark-highlight {
+    border-color: #284268;
+    background-image: linear-gradient(to right, #172a42, #1b304c, #15273d);
+  }
 }

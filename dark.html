@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Acompanhe os objetivos financeiros da sua família.">
+  <title>Objetivos financeiros | Prosperidade da Casa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="dark-theme min-h-screen bg-[#EAF4F2] font-sans text-[#1F2937] antialiased">
+  <div class="min-h-screen lg:flex">
+    <aside class="dark-sidebar w-full border-b border-[#E2E8F0] bg-white lg:min-h-screen lg:w-[232px] lg:flex-none lg:border-b-0 lg:border-r">
+      <div class="flex min-h-[72px] items-center justify-between border-b border-[#E2E8F0] px-5 sm:px-6">
+        <h1 class="text-[17px] font-bold tracking-tight text-[#1F2937]">Prosperidade da Casa</h1>
+        <button id="mobile-menu-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="main-menu" class="flex h-10 w-10 items-center justify-center rounded-lg border border-[#E2E8F0] text-[#64748B] transition-colors hover:bg-[#F1F5F9] hover:text-[#1F2937] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3B82F6] lg:hidden">
+          <svg id="menu-open-icon" aria-hidden="true" class="lucide-icon h-5 w-5" viewBox="0 0 24 24"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+          <svg id="menu-close-icon" aria-hidden="true" class="lucide-icon hidden h-5 w-5" viewBox="0 0 24 24"><line x1="18" x2="6" y1="6" y2="18"></line><line x1="6" x2="18" y1="6" y2="18"></line></svg>
+        </button>
+      </div>
+      <nav id="main-menu" aria-label="Menu principal" class="hidden grid grid-cols-2 gap-1 p-4 pt-5 sm:grid-cols-3 lg:block lg:space-y-1 lg:pt-6">
+        <a href="#" class="flex min-h-10 items-center gap-2 rounded-lg px-2 py-2 text-[13px] text-[#64748B] transition-colors hover:bg-[#F1F5F9] hover:text-[#1F2937] sm:gap-3 sm:px-3 sm:text-[14px] lg:py-2.5">
+          <svg aria-hidden="true" class="lucide-icon h-[18px] w-[18px] shrink-0" viewBox="0 0 24 24"><rect height="7" rx="1" width="7" x="3" y="3"></rect><rect height="7" rx="1" width="7" x="14" y="3"></rect><rect height="7" rx="1" width="7" x="14" y="14"></rect><rect height="7" rx="1" width="7" x="3" y="14"></rect></svg>
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="flex min-h-10 items-center gap-2 rounded-lg px-2 py-2 text-[13px] text-[#64748B] transition-colors hover:bg-[#F1F5F9] hover:text-[#1F2937] sm:gap-3 sm:px-3 sm:text-[14px] lg:py-2.5">
+          <svg aria-hidden="true" class="lucide-icon h-[18px] w-[18px] shrink-0" viewBox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="5"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg>
+          <span>Situação financeira</span>
+        </a>
+        <a href="#" class="flex min-h-10 items-center gap-2 rounded-lg px-2 py-2 text-[13px] text-[#64748B] transition-colors hover:bg-[#F1F5F9] hover:text-[#1F2937] sm:gap-3 sm:px-3 sm:text-[14px] lg:py-2.5">
+          <svg aria-hidden="true" class="lucide-icon h-[18px] w-[18px] shrink-0" viewBox="0 0 24 24"><rect height="18" rx="2" width="18" x="3" y="4"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+          <span>Planejamento</span>
+        </a>
+        <a href="#" class="flex min-h-10 items-center gap-2 rounded-lg px-2 py-2 text-[13px] text-[#64748B] transition-colors hover:bg-[#F1F5F9] hover:text-[#1F2937] sm:gap-3 sm:px-3 sm:text-[14px] lg:py-2.5">
+          <svg aria-hidden="true" class="lucide-icon h-[18px] w-[18px] shrink-0" viewBox="0 0 24 24"><path d="m16 3 4 4-4 4"></path><path d="M20 7H4"></path><path d="m8 21-4-4 4-4"></path><path d="M4 17h16"></path></svg>
+          <span>Planejado × realizado</span>
+        </a>
+        <a href="#" aria-current="page" class="flex min-h-10 items-center gap-2 rounded-lg border border-[#BFDBFE] bg-[#DBEAFE] px-2 py-2 text-[13px] font-semibold text-[#1D4ED8] shadow-sm transition-colors sm:gap-3 sm:px-3 sm:text-[14px] lg:py-2.5">
+          <svg aria-hidden="true" class="lucide-icon h-[18px] w-[18px] shrink-0 text-[#2563EB]" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+          <span>Objetivos financeiros</span>
+        </a>
+        <a href="#" class="flex min-h-10 items-center gap-2 rounded-lg px-2 py-2 text-[13px] text-[#64748B] transition-colors hover:bg-[#F1F5F9] hover:text-[#1F2937] sm:gap-3 sm:px-3 sm:text-[14px] lg:py-2.5">
+          <svg aria-hidden="true" class="lucide-icon h-[18px] w-[18px] shrink-0" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"></path><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+          <span>Compras compartilhadas</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="min-w-0 flex-1 bg-[#EAF4F2]">
+      <header class="dark-header flex min-h-[72px] items-center border-b border-[#E2E8F0] bg-white px-5 sm:px-8">
+        <div class="flex items-center gap-2 text-[13px] font-medium text-[#64748B]">
+          <span>Visão geral</span>
+          <span class="text-[#94A3B8]">/</span>
+          <span aria-current="page" class="font-semibold text-[#1F2937]">Objetivos financeiros</span>
+        </div>
+      </header>
+
+      <div class="mx-auto flex w-full max-w-[1600px] flex-col gap-6 p-5 sm:p-6 lg:p-8">
+        <section class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 class="text-[26px] font-bold leading-tight tracking-tight text-[#1F2937] sm:text-[28px]">Objetivos financeiros</h2>
+            <p class="mt-1 text-[14px] font-normal text-[#64748B]">Transforme seus planos em conquistas.</p>
+          </div>
+          <button type="button" class="inline-flex min-h-10 w-fit items-center gap-2 rounded-lg bg-[#3B82F6] px-4 py-2.5 text-[14px] font-medium text-white shadow-sm transition-colors hover:bg-[#2563EB]">
+            <svg aria-hidden="true" class="lucide-icon h-[18px] w-[18px]" viewBox="0 0 24 24"><line x1="12" x2="12" y1="5" y2="19"></line><line x1="5" x2="19" y1="12" y2="12"></line></svg>
+            <span>+ Novo objetivo</span>
+          </button>
+        </section>
+
+        <section aria-label="Resumo dos objetivos" class="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+          <article class="flex min-w-0 items-center justify-between gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-[0_2px_8px_rgba(31,41,55,0.06)]">
+            <div class="min-w-0">
+              <span class="text-[12px] font-medium uppercase tracking-wider text-[#64748B]">Objetivos cadastrados</span>
+              <div class="mt-1 text-[30px] font-semibold leading-none text-[#1F2937]">3</div>
+              <p class="mt-1.5 text-[12px] font-medium text-[#64748B]">2 ativos · 1 concluído</p>
+            </div>
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#DBEAFE] bg-[#EFF6FF] text-[#2563EB]">
+              <svg aria-hidden="true" class="lucide-icon h-5 w-5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+            </div>
+          </article>
+          <article class="flex min-w-0 items-center justify-between gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-[0_2px_8px_rgba(31,41,55,0.06)]">
+            <div class="min-w-0">
+              <span class="text-[12px] font-medium uppercase tracking-wider text-[#64748B]">Total acumulado</span>
+              <div class="mt-1 text-[26px] font-semibold leading-none tracking-tight text-[#1F2937] sm:text-[30px]">R$ 6.200,00</div>
+              <p class="mt-1.5 text-[12px] font-medium text-[#64748B]">Soma de todos os objetivos</p>
+            </div>
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#DBEAFE] bg-[#EFF6FF] text-[#2563EB]">
+              <svg aria-hidden="true" class="lucide-icon h-5 w-5" viewBox="0 0 24 24"><rect height="14" rx="2" ry="2" width="20" x="2" y="7"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            </div>
+          </article>
+          <article class="relative flex min-w-0 items-center justify-between gap-3 overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-[0_2px_8px_rgba(31,41,55,0.06)]">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-[12px] font-medium uppercase tracking-wider text-[#64748B]">Objetivos concluídos</span>
+                <span aria-hidden="true" class="h-2 w-2 rounded-full bg-[#16A34A]"></span>
+              </div>
+              <div class="mt-1 text-[30px] font-semibold leading-none text-[#16A34A]">1</div>
+              <p class="mt-1.5 text-[12px] font-medium text-[#166534]">100% da meta atingida</p>
+            </div>
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#BBF7D0] bg-[#F0FDF4] text-[#16A34A]">
+              <svg aria-hidden="true" class="lucide-icon h-5 w-5" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+          </article>
+        </section>
+
+        <section aria-labelledby="completed-goal-title" class="dark-highlight rounded-2xl border border-[#BBF7D0] bg-white p-5 shadow-[0_2px_8px_rgba(31,41,55,0.06)] sm:p-6">
+          <div class="mb-4 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div class="flex min-w-0 items-start gap-3.5">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#BBF7D0] bg-[#F0FDF4] text-[#16A34A]">
+                <svg aria-hidden="true" class="lucide-icon h-6 w-6" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
+              </div>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                  <h3 id="completed-goal-title" class="text-[19px] font-semibold tracking-tight text-[#1F2937]">Notebook novo</h3>
+                  <span class="rounded-full border border-[#BBF7D0] bg-[#F0FDF4] px-2.5 py-0.5 text-[11px] font-semibold text-[#166534]">Objetivo alcançado</span>
+                </div>
+                <p class="mt-0.5 flex items-center gap-1.5 text-[13px] font-medium text-[#16A34A]">
+                  <svg aria-hidden="true" class="lucide-icon h-3.5 w-3.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Meta atingida!
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-4 sm:justify-end sm:gap-6">
+              <div class="sm:text-right">
+                <div class="text-[20px] font-bold leading-tight text-[#1F2937]">R$ 3.000,00</div>
+                <div class="text-[12px] font-medium text-[#64748B]">Meta: R$ 3.000,00</div>
+              </div>
+              <button type="button" aria-label="Editar objetivo Notebook novo" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] text-[#64748B] transition-colors hover:bg-[#F1F5F9] hover:text-[#1F2937]">
+                <svg aria-hidden="true" class="lucide-icon h-4 w-4" viewBox="0 0 24 24"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"></path><path d="m15 5 4 4"></path></svg>
+              </button>
+            </div>
+          </div>
+          <div class="space-y-1.5 pt-1">
+            <div class="flex items-center justify-between gap-3 text-[12px]">
+              <span class="font-medium text-[#64748B]">Progresso concluído</span>
+              <span class="shrink-0 font-semibold text-[#16A34A]">100% concluído</span>
+            </div>
+            <div role="progressbar" aria-label="Progresso do objetivo Notebook novo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" class="h-3 w-full overflow-hidden rounded-full border border-[#CBD5E1]/60 bg-[#E2E8F0] p-0.5">
+              <div class="h-full w-full rounded-full bg-[#16A34A]"></div>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="active-goals-title" class="flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-3">
+            <h3 id="active-goals-title" class="text-[17px] font-semibold tracking-tight text-[#1F2937]">Em andamento</h3>
+            <span class="text-right text-[12px] font-medium text-[#64748B]">2 objetivos ativos</span>
+          </div>
+          <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+            <article class="flex min-w-0 flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-[0_2px_8px_rgba(31,41,55,0.06)] transition-colors hover:border-[#CBD5E1] sm:p-6">
+              <div>
+                <div class="flex items-start justify-between gap-3">
+                  <div class="flex min-w-0 items-center gap-3">
+                    <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#DBEAFE] bg-[#EFF6FF] text-[#2563EB]">
+                      <svg aria-hidden="true" class="lucide-icon h-5 w-5" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>
+                    </div>
+                    <div class="min-w-0">
+                      <h4 class="text-[16px] font-semibold tracking-tight text-[#1F2937]">Reserva para viagens</h4>
+                      <span class="mt-0.5 inline-block rounded-md border border-[#BFDBFE] bg-[#EFF6FF] px-2 py-0.5 text-[11px] font-medium text-[#1D4ED8]">Em andamento</span>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Editar objetivo Reserva para viagens" class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] text-[#64748B] transition-colors hover:bg-[#F1F5F9] hover:text-[#1F2937]">
+                    <svg aria-hidden="true" class="lucide-icon h-3.5 w-3.5" viewBox="0 0 24 24"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"></path><path d="m15 5 4 4"></path></svg>
+                  </button>
+                </div>
+                <div class="mt-5 flex items-baseline justify-between gap-3 border-b border-[#E2E8F0] pb-4">
+                  <div class="min-w-0">
+                    <div class="text-[12px] font-medium text-[#64748B]">Valor acumulado</div>
+                    <div class="mt-0.5 text-[22px] font-bold tracking-tight text-[#1F2937] sm:text-[24px]">R$ 2.400,00</div>
+                  </div>
+                  <div class="shrink-0 text-right">
+                    <div class="text-[12px] font-medium text-[#64748B]">Meta</div>
+                    <div class="mt-0.5 text-[15px] font-semibold text-[#64748B]">R$ 6.000,00</div>
+                  </div>
+                </div>
+                <div class="mt-4 space-y-1.5">
+                  <div class="flex justify-between gap-3 text-[12px]">
+                    <span class="text-[#64748B]">Progresso</span>
+                    <span class="shrink-0 font-semibold text-[#16A34A]">40% concluído</span>
+                  </div>
+                  <div role="progressbar" aria-label="Progresso do objetivo Reserva para viagens" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40" class="h-2.5 w-full overflow-hidden rounded-full bg-[#E2E8F0]">
+                    <div class="h-full w-[40%] rounded-full bg-[#16A34A]"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-3 flex flex-wrap items-center justify-between gap-3 border-t border-[#E2E8F0] pt-4">
+                <span class="text-[12px] text-[#64748B]">Faltam R$ 3.600,00</span>
+                <button type="button" class="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#2563EB] transition-colors hover:text-[#1D4ED8]">
+                  <span>Ver detalhes</span>
+                  <svg aria-hidden="true" class="lucide-icon h-3.5 w-3.5" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+              </div>
+            </article>
+
+            <article class="flex min-w-0 flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-[0_2px_8px_rgba(31,41,55,0.06)] transition-colors hover:border-[#CBD5E1] sm:p-6">
+              <div>
+                <div class="flex items-start justify-between gap-3">
+                  <div class="flex min-w-0 items-center gap-3">
+                    <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#DBEAFE] bg-[#EFF6FF] text-[#2563EB]">
+                      <svg aria-hidden="true" class="lucide-icon h-5 w-5" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                    </div>
+                    <div class="min-w-0">
+                      <h4 class="text-[16px] font-semibold tracking-tight text-[#1F2937]">Curso de especialização</h4>
+                      <span class="mt-0.5 inline-block rounded-md border border-[#BFDBFE] bg-[#EFF6FF] px-2 py-0.5 text-[11px] font-medium text-[#1D4ED8]">Em andamento</span>
+                    </div>
+                  </div>
+                  <button type="button" aria-label="Editar objetivo Curso de especialização" class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] text-[#64748B] transition-colors hover:bg-[#F1F5F9] hover:text-[#1F2937]">
+                    <svg aria-hidden="true" class="lucide-icon h-3.5 w-3.5" viewBox="0 0 24 24"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"></path><path d="m15 5 4 4"></path></svg>
+                  </button>
+                </div>
+                <div class="mt-5 flex items-baseline justify-between gap-3 border-b border-[#E2E8F0] pb-4">
+                  <div class="min-w-0">
+                    <div class="text-[12px] font-medium text-[#64748B]">Valor acumulado</div>
+                    <div class="mt-0.5 text-[22px] font-bold tracking-tight text-[#1F2937] sm:text-[24px]">R$ 800,00</div>
+                  </div>
+                  <div class="shrink-0 text-right">
+                    <div class="text-[12px] font-medium text-[#64748B]">Meta</div>
+                    <div class="mt-0.5 text-[15px] font-semibold text-[#64748B]">R$ 2.000,00</div>
+                  </div>
+                </div>
+                <div class="mt-4 space-y-1.5">
+                  <div class="flex justify-between gap-3 text-[12px]">
+                    <span class="text-[#64748B]">Progresso</span>
+                    <span class="shrink-0 font-semibold text-[#16A34A]">40% concluído</span>
+                  </div>
+                  <div role="progressbar" aria-label="Progresso do objetivo Curso de especialização" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40" class="h-2.5 w-full overflow-hidden rounded-full bg-[#E2E8F0]">
+                    <div class="h-full w-[40%] rounded-full bg-[#16A34A]"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-3 flex flex-wrap items-center justify-between gap-3 border-t border-[#E2E8F0] pt-4">
+                <span class="text-[12px] text-[#64748B]">Faltam R$ 1.200,00</span>
+                <button type="button" class="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#2563EB] transition-colors hover:text-[#1D4ED8]">
+                  <span>Ver detalhes</span>
+                  <svg aria-hidden="true" class="lucide-icon h-3.5 w-3.5" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script>
+    const menuToggle = document.querySelector("#mobile-menu-toggle");
+    const mainMenu = document.querySelector("#main-menu");
+    const openIcon = document.querySelector("#menu-open-icon");
+    const closeIcon = document.querySelector("#menu-close-icon");
+
+    function setMenuOpen(isOpen) {
+      mainMenu.classList.toggle("hidden", !isOpen);
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Fechar menu de navegação" : "Abrir menu de navegação");
+      openIcon.classList.toggle("hidden", isOpen);
+      closeIcon.classList.toggle("hidden", !isOpen);
+    }
+
+    menuToggle.addEventListener("click", () => {
+      setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+        setMenuOpen(false);
+        menuToggle.focus();
+      }
+    });
+  </script>
+</body>
+</html>
